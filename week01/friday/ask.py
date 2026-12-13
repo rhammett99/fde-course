@@ -8,7 +8,7 @@ client = anthropic.Client()
 reply = client.messages.create(
     model='claude-haiku-5-5',
     max_tokens=200,
-    messages=[{'role': 'user', 'content': "What's the capital of the United States?"}]
+    messages=[{'role': 'user', 'content': "What's the capital of Canada?"}]
 )
 print(reply.content[0].text)
 print(reply.usage)
