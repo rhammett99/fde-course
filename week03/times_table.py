@@ -1,8 +1,8 @@
 def main():
     number = int(input("Number: "))
 
-    for i in range(12):
-        print(f"{i + 1} x {number} = {number*(i+1)}")
+    for i in range(1,13):
+        print(f"{i} x {number} = {number*i}")
 
 
 main()
